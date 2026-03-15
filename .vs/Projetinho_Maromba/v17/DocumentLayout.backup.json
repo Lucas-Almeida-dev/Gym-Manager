@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|c:\\users\\lucas\\downloads\\c\u00F3pia de projetinho_maromba. (1)\\projetinho_maromba\\frminstrutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:frminstrutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\frminstrutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:frminstrutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|c:\\users\\lucas\\downloads\\c\u00F3pia de projetinho_maromba. (1)\\projetinho_maromba\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|c:\\users\\lucas\\downloads\\c\u00F3pia de projetinho_maromba. (1)\\projetinho_maromba\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|c:\\users\\lucas\\downloads\\c\u00F3pia de projetinho_maromba. (1)\\projetinho_maromba\\frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|c:\\users\\lucas\\downloads\\c\u00F3pia de projetinho_maromba. (1)\\projetinho_maromba\\projetinho_maromba.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8A86DCB3-C0DD-F181-7E52-1BCDDCAFEE75}|Projetinho_Maromba.csproj|solutionrelative:projetinho_maromba.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Conexao.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\Conexao.cs",
+              "RelativeDocumentMoniker": "Conexao.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\Conexao.cs",
+              "RelativeToolTip": "Conexao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T21:14:37.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmAluno.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmAluno.cs",
+              "RelativeDocumentMoniker": "FrmAluno.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmAluno.cs",
+              "RelativeToolTip": "FrmAluno.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwFYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:32:59.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmInstrutor.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmInstrutor.cs",
+              "RelativeDocumentMoniker": "FrmInstrutor.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmInstrutor.cs",
+              "RelativeToolTip": "FrmInstrutor.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:32:49.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmLogin.cs",
+              "RelativeToolTip": "FrmLogin.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:32:36.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmLogin.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\Projetinho_Maromba\\Projetinho_Maromba\\FrmLogin.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\Projetinho_Maromba\\Projetinho_Maromba\\FrmLogin.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:31:59.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmInstrutor.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmInstrutor.cs",
+              "RelativeDocumentMoniker": "FrmInstrutor.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\Projetinho_Maromba\\Projetinho_Maromba\\FrmInstrutor.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\Projetinho_Maromba\\Projetinho_Maromba\\FrmInstrutor.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:31:58.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmAluno.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\FrmAluno.cs",
+              "RelativeDocumentMoniker": "FrmAluno.cs",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\Projetinho_Maromba\\Projetinho_Maromba\\FrmAluno.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\Projetinho_Maromba\\Projetinho_Maromba\\FrmAluno.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:31:53.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Projetinho_Maromba.csproj",
+              "DocumentMoniker": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\Projetinho_Maromba.csproj",
+              "RelativeDocumentMoniker": "Projetinho_Maromba.csproj",
+              "ToolTip": "C:\\Users\\Lucas\\Downloads\\C\u00F3pia de Projetinho_Maromba. (1)\\Projetinho_Maromba\\Projetinho_Maromba.csproj",
+              "RelativeToolTip": "Projetinho_Maromba.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-02T17:31:45.819Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
