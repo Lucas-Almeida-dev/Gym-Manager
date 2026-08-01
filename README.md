@@ -1,4 +1,4 @@
-# 🏋️ Projetinho Maromba
+#  Projetinho Maromba
 
 Sistema simples de gerenciamento de academia desenvolvido em **C# com Windows Forms (.NET 6)**.
 
@@ -6,7 +6,7 @@ O sistema permite o cadastro e gerenciamento de alunos, instrutores e treinos.
 
 ---
 
-## 📚 Funcionalidades
+##  Funcionalidades
 
 - Cadastro de alunos
 - Cadastro de instrutores
@@ -15,7 +15,7 @@ O sistema permite o cadastro e gerenciamento de alunos, instrutores e treinos.
 
 ---
 
-## ⚙️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 - C#
 - Windows Forms
@@ -25,7 +25,7 @@ O sistema permite o cadastro e gerenciamento de alunos, instrutores e treinos.
 
 ---
 
-## 🚀 Como executar o projeto
+##  Como executar o projeto
 
 1. Extraia o ZIP do projeto.
 2. Abra o arquivo `Projetinho_Maromba.csproj` no **Visual Studio 2022**.
@@ -36,7 +36,7 @@ O sistema permite o cadastro e gerenciamento de alunos, instrutores e treinos.
 
 ---
 
-## 🗄️ Banco de Dados
+##  Banco de Dados
 
 O projeto utiliza **MySQL/MariaDB**.
 
@@ -48,7 +48,7 @@ O script `bd_academia.sql` cria:
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 Projeto acadêmico desenvolvido para praticar:
 
